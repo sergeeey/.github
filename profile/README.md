@@ -1,68 +1,50 @@
-# 👋 Hi, I'm Sergey
+# Hi, I'm Sergey
 
-I'm a systems architect and engineer working with **real-world data systems**: geospatial platforms, 24/7 telemetry, continuous recording, logs, and automated pipelines. My focus is not demos or benchmarks — but **systems that survive production, noise, scale and time**.
+Systems architect and engineer. I build things that work with **real-world data** — from 3D genome structure to satellite mineral prospecting to financial derivatives pricing.
+
+Currently: bioRxiv preprint under review.
 
 ---
 
-## 🧭 Core Areas
+## Flagship Project
 
-- 🌍 **Geospatial systems** - spatial data pipelines - tiling, indexing, validation - large-scale raster & vector processing
-- - 📡 **Telemetry & 24/7 data ingestion** - continuous streams - fault-tolerant ingestion - anomaly detection & quality control
-  - - 🧪 **Data validation & reliability** - ground-truth checks - physical & semantic validation - fail-closed system design
-    - - 🤖 **AI-assisted engineering** - AI for analysis, automation, anomaly detection - AI as a decision-support tool (not blind execution) - reproducible, auditable pipelines
-     
-      - ---
+### [ARCHCODE](https://github.com/sergeeey/ARCHCODE) — 3D Chromatin Loop Extrusion Simulator
 
-      ## 🛠️ Technology Stack (practical, not theoretical)
+Physics-based simulator that predicts structural pathogenicity of genomic variants. Applied to 1,103 ClinVar variants across 7 loci (27,760 variants total).
 
-      **Languages**
-      - Python, Bash, PowerShell
-      - - SQL
-       
-        - **Data & Processing**
-        - - GeoTIFF, NetCDF, vector/raster pipelines
-          - - Streaming & batch processing
-            - - Log and telemetry processing
-             
-              - **Infrastructure**
-              - - Linux / Windows
-                - - Automated workflows
-                  - - Long-running (24/7) systems
-                   
-                    - **AI & Analysis**
-                    - - Local & cloud LLM usage
-                      - - AI-assisted validation and exploration
-                        - - Experiment-driven prototyping
-                         
-                          - ---
+**Key results:** AUC 0.977 | Hi-C r = 0.28–0.59 | 20 VEP-invisible "pearl" variants discovered | Benchmarked against Akita & AlphaGenome
 
-                          ## 🧩 Engineering Principles
+> Boyko, S.V. (2026). *ARCHCODE: 3D Chromatin Loop Extrusion Simulation Reveals Structural Pathogenicity Invisible to Sequence-Based Predictors in β-Globin Variants.* bioRxiv (under review).
 
-                          - Reliability beats cleverness
-                          - - Validation before conclusions
-                            - - No ground truth → no confidence
-                              - - Automation must be observable
-                                - - AI is a tool, not an oracle
-                                 
-                                  - ---
+---
 
-                                  ## 📂 Selected Projects
+## Domains
 
-                                  > Repositories here focus on **architecture, validation logic and pipelines**, not toy examples.
-                                  >
-                                  > - **Geospatial pipelines** — scalable spatial processing & validation
-                                  > - - **Telemetry systems** — continuous ingestion, monitoring, anomaly detection
-                                  >   - - **AI experiments** — controlled use of LLMs for engineering tasks
-                                  >    
-                                  >     - (Each project includes design notes and constraints where relevant.)
-                                  >    
-                                  >     - ---
-                                  >
-                                  > ## 📫 Contact & Collaboration
-                                  >
-                                  > - GitHub Issues / Discussions — preferred
-                                  > - - Collaboration on **engineering-grade systems**, not hype projects
-                                  >  
-                                  >   - ---
-                                  >
-                                  > *Building systems that can be trusted — even when nobody is watching.*
+**Computational Genomics** — chromatin simulation, variant pathogenicity, ClinVar pipelines, Hi-C validation
+
+**Geospatial & Remote Sensing** — Sentinel-2 spectral anomaly detection, mineral prospectivity mapping, interactive GeoJSON overlays
+
+**Quantitative Finance** — Chernoff operator splitting for derivatives pricing, certified error bounds, Markov chain methods
+
+**AI-Assisted Engineering** — autonomous analysis systems, LLM-driven pipelines, scientific integrity protocols for AI-generated code
+
+---
+
+## Stack
+
+Python, TypeScript, React, Three.js, Zustand, Tailwind, Vitest, Docker, Vite
+
+Local inference: Ollama, vLLM, Whisper (RTX 5070 Ti)
+
+---
+
+## Principles
+
+- Reliability over cleverness
+- Validation before conclusions
+- AI is a tool, not an oracle
+- Transparency over perfection
+
+---
+
+*Building systems that can be trusted — even when nobody is watching.*
